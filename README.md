@@ -46,7 +46,7 @@
 [Academics](https://soumyak4.in/Academics/) · [Experiences](https://soumyak4.in/Experiences/) · [Buy Me a Coffee ☕](https://buymeacoffee.com/soumyak4)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C289%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C290%20hrs%2034%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-38.74%20million%20lines%20of%20code-blue?style=flat)
 
@@ -54,7 +54,7 @@
 
 > 📦 1.7 MB Used in GitHub's Storage 
  > 
-> 🏆 3,496 Contributions in the Year 2026
+> 🏆 3,497 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -65,10 +65,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                677 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
-🌆 Daytime                784 commits         █████░░░░░░░░░░░░░░░░░░░░   20.60 % 
-🌃 Evening                1161 commits        ████████░░░░░░░░░░░░░░░░░   30.51 % 
-🌙 Night                  1183 commits        ████████░░░░░░░░░░░░░░░░░   31.09 % 
+🌞 Morning                677 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
+🌆 Daytime                785 commits         █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
+🌃 Evening                1165 commits        ████████░░░░░░░░░░░░░░░░░   30.55 % 
+🌙 Night                  1187 commits        ████████░░░░░░░░░░░░░░░░░   31.12 % 
 ```
 
 
@@ -78,10 +78,10 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 🐱‍💻 Projects: 
-testHub                  30 hrs 7 mins       ███████████████████████░░   93.97 % 
-lang-flash               52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
-aigp                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
-swhub                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+testHub                  29 hrs 52 mins      ████████████████████████░   94.19 % 
+lang-flash               52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
+aigp                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+swhub                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
 BLABE                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 ```
 
@@ -98,7 +98,7 @@ Dart                     5 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 01:19:01 UTC
+ Last Updated on 06/12/2026 00:31:31 UTC
 <!--END_SECTION:waka-->
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
 
