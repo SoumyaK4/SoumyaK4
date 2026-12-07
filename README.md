@@ -48,13 +48,13 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C290%20hrs%2034%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-38.74%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-38.75%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.7 MB Used in GitHub's Storage 
  > 
-> 🏆 3,497 Contributions in the Year 2026
+> 🏆 3,511 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -65,10 +65,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                677 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.75 % 
-🌆 Daytime                785 commits         █████░░░░░░░░░░░░░░░░░░░░   20.58 % 
-🌃 Evening                1165 commits        ████████░░░░░░░░░░░░░░░░░   30.55 % 
-🌙 Night                  1187 commits        ████████░░░░░░░░░░░░░░░░░   31.12 % 
+🌞 Morning                677 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
+🌆 Daytime                795 commits         █████░░░░░░░░░░░░░░░░░░░░   20.72 % 
+🌃 Evening                1174 commits        ████████░░░░░░░░░░░░░░░░░   30.60 % 
+🌙 Night                  1191 commits        ████████░░░░░░░░░░░░░░░░░   31.04 % 
 ```
 
 
@@ -78,11 +78,11 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 🐱‍💻 Projects: 
-testHub                  29 hrs 52 mins      ████████████████████████░   94.19 % 
-lang-flash               52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
-aigp                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-swhub                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-BLABE                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+testHub                  29 hrs              ██████████████████████░░░   88.13 % 
+lang-flash               2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+aigp                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
+CoreTube                 23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+RhymeTime                20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
 ```
 
 **I Mostly Code in HTML** 
@@ -91,14 +91,14 @@ BLABE                    5 mins              ░░░░░░░░░░░�
 HTML                     13 repos            █████░░░░░░░░░░░░░░░░░░░░   20.63 % 
 JavaScript               12 repos            █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
 Python                   11 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.46 % 
-TypeScript               6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+TypeScript               7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 Dart                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
 ```
 
 
 
 
- Last Updated on 06/12/2026 00:31:31 UTC
+ Last Updated on 07/12/2026 00:36:27 UTC
 <!--END_SECTION:waka-->
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
 
