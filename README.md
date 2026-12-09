@@ -46,15 +46,15 @@
 [Academics](https://soumyak4.in/Academics/) · [Experiences](https://soumyak4.in/Experiences/) · [Buy Me a Coffee ☕](https://buymeacoffee.com/soumyak4)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C293%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C293%20hrs%2056%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-38.74%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-51.03%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.7 MB Used in GitHub's Storage 
  > 
-> 🏆 3,528 Contributions in the Year 2026
+> 🏆 3,532 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -65,10 +65,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                681 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
-🌆 Daytime                795 commits         █████░░░░░░░░░░░░░░░░░░░░   20.86 % 
-🌃 Evening                1154 commits        ████████░░░░░░░░░░░░░░░░░   30.27 % 
-🌙 Night                  1182 commits        ████████░░░░░░░░░░░░░░░░░   31.01 % 
+🌞 Morning                1107 commits        █████░░░░░░░░░░░░░░░░░░░░   19.10 % 
+🌆 Daytime                1240 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
+🌃 Evening                1692 commits        ███████░░░░░░░░░░░░░░░░░░   29.20 % 
+🌙 Night                  1756 commits        ████████░░░░░░░░░░░░░░░░░   30.30 % 
 ```
 
 
@@ -78,11 +78,11 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 🐱‍💻 Projects: 
-testHub                  23 hrs 36 mins      █████████████████████░░░░   85.81 % 
-lang-flash               2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
-aigp                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
-CoreTube                 23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
-RhymeTime                20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+testHub                  30 hrs 18 mins      ██████████████████████░░░   88.12 % 
+lang-flash               2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
+flathub-swhub            37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+swhub                    25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+CoreTube                 23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
 ```
 
 **I Mostly Code in HTML** 
@@ -98,7 +98,7 @@ Dart                     5 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 07:33:56 UTC
+ Last Updated on 09/12/2026 05:14:15 UTC
 <!--END_SECTION:waka-->
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
 
