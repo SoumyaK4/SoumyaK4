@@ -48,7 +48,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C301%20hrs%2057%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-41.24%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-26.46%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -65,10 +65,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1115 commits        █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
-🌆 Daytime                1225 commits        █████░░░░░░░░░░░░░░░░░░░░   21.44 % 
-🌃 Evening                1676 commits        ███████░░░░░░░░░░░░░░░░░░   29.34 % 
-🌙 Night                  1697 commits        ███████░░░░░░░░░░░░░░░░░░   29.70 % 
+🌞 Morning                397 commits         █████░░░░░░░░░░░░░░░░░░░░   20.11 % 
+🌆 Daytime                353 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
+🌃 Evening                616 commits         ████████░░░░░░░░░░░░░░░░░   31.21 % 
+🌙 Night                  608 commits         ████████░░░░░░░░░░░░░░░░░   30.80 % 
 ```
 
 
@@ -78,11 +78,11 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 🐱‍💻 Projects: 
-testHub                  27 hrs 49 mins      ██████████████████████░░░   87.47 % 
-lang-flash               2 hrs 12 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
-flathub-swhub            37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.98 % 
-swhub                    25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
-CoreTube                 23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+testHub                  12 hrs 54 mins      ████████████████████░░░░░   81.43 % 
+lang-flash               1 hr 20 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+flathub-swhub            37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+CoreTube                 23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
+RhymeTime                20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
 ```
 
 **I Mostly Code in HTML** 
@@ -98,7 +98,7 @@ Dart                     5 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 09:11:14 UTC
+ Last Updated on 11/12/2026 10:43:19 UTC
 <!--END_SECTION:waka-->
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
 
