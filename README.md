@@ -65,10 +65,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1189 commits        █████░░░░░░░░░░░░░░░░░░░░   20.22 % 
-🌆 Daytime                1242 commits        █████░░░░░░░░░░░░░░░░░░░░   21.13 % 
-🌃 Evening                1692 commits        ███████░░░░░░░░░░░░░░░░░░   28.78 % 
-🌙 Night                  1756 commits        ███████░░░░░░░░░░░░░░░░░░   29.87 % 
+🌞 Morning                1223 commits        █████░░░░░░░░░░░░░░░░░░░░   20.68 % 
+🌆 Daytime                1242 commits        █████░░░░░░░░░░░░░░░░░░░░   21.00 % 
+🌃 Evening                1692 commits        ███████░░░░░░░░░░░░░░░░░░   28.61 % 
+🌙 Night                  1756 commits        ███████░░░░░░░░░░░░░░░░░░   29.70 % 
 ```
 
 
@@ -78,11 +78,11 @@
 🕑︎ Time Zone: Asia/Kolkata
 
 🐱‍💻 Projects: 
-testHub                  12 hrs 16 mins      ████████████████████░░░░░   80.42 % 
-lang-flash               1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-flathub-swhub            37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
-CoreTube                 23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
-RhymeTime                20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
+testHub                  11 hrs 42 mins      ████████████████████░░░░░   79.67 % 
+lang-flash               1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+flathub-swhub            37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+CoreTube                 23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+RhymeTime                20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
 ```
 
 **I Mostly Code in HTML** 
@@ -98,7 +98,7 @@ Dart                     5 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 11:09:56 UTC
+ Last Updated on 13/12/2026 09:01:11 UTC
 <!--END_SECTION:waka-->
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
 
