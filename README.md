@@ -71,31 +71,6 @@
 🌙 Night                  1756 commits        ███████░░░░░░░░░░░░░░░░░░   29.47 % 
 ```
 
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-🐱‍💻 Projects: 
-testHub                  10 hrs 29 mins      ███████████████████████░░   92.27 % 
-flathub-swhub            37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.54 % 
-swhub                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-```
-
-**I Mostly Code in HTML** 
-
-```text
-HTML                     13 repos            █████░░░░░░░░░░░░░░░░░░░░   20.31 % 
-JavaScript               12 repos            █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
-Python                   11 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
-TypeScript               7 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.94 % 
-Dart                     5 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
-```
-
-
-
-
  Last Updated on 14/12/2026 09:28:35 UTC
 <!--END_SECTION:waka-->
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
