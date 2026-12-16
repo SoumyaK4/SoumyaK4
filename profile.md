@@ -6,13 +6,13 @@ permalink: /
 
 ## Hi, I’m Soumya (SoumyaK4) 👋 A Passionate Student/Teacher From Kolkata, India
 
-I teach Martial Arts and create practical learning resources & tools that make it easier to study, play, and teach Go/Baduk/Weiqi.
+I teach martial arts and Go (Baduk/Weiqi). I build tools and learning resources for Go players and teachers.
 
 ## Current Work
 
-| ⚫⚪ [Association of Indian Go Players](https://aigp.org.in/) | Webmaster, Teacher |
-| 🥋 [Body & Brain Dojo](/project/B&B-Dojo) | Martial-arts teaching and practice |
-| 🎉 [Let's Go! / New Year Go Festival](https://nygf.soumyak4.in/) | Server admin for community Go events |
+| ⚫⚪ [Association of Indian Go Players](https://aigp.org.in/) | Webmaster, Teacher, Tournament Director |
+| 🥋 [Body & Brain Dojo](/project/B&B-Dojo/) | Martial-arts teaching and practice |
+| 🎉 [Go Events Online](https://nygf.soumyak4.in/) | Server admin for community Go events |
 
 ## Personal Projects 
 ---
@@ -20,15 +20,15 @@ I teach Martial Arts and create practical learning resources & tools that make i
 ### Go / Baduk / Weiqi
 
 | 🎓 [Weiqi Roadmap](https://weiqi.soumyak4.in/) | A structured, free learning path for Go players from beginner onward |
-| ⚪⚫ [BadukTube](https://baduktube.soumyak4.in/) | A searchable collection of free Go lectures and study series |
-| ⚫⚪ [SWHub](https://github.com/SoumyaK4/SWHub/releases/latest) | Swiss Army Knife for Go Studying & Playing |
-| 📖 [GoBookz](https://gobookz.soumyak4.in/) | Turn PDF Go books into offline HTML readers with interactive diagrams and searchable text |
-| 🎓 [Weiqi Tracker](https://wq-tracker.soumyak4.in/) | Log games, tsumego practice, and monthly goals offline, with JSON backups |
+| ⚪⚫ [BadukTube](https://baduktube.soumyak4.in/) | Find free Go lectures by topic, rank, or board pattern |
+| ⚫⚪ [SWHub](/project/SWHub/) | Swiss Army Knife for Studying & Playing Go |
+| 📖 [GoBookz](https://gobookz.soumyak4.in/) | Read Digital Go books offline or write your own Go books |
+| 🎓 [Weiqi Tracker](/project/Weiqi-Tracker/) | Log games, tsumego practice, and monthly goals offline, with JSON backups |
 | 🎼 [SGF to Music Video](https://sgf2mv.soumyak4.in/) | Turn Go games into music videos, or create PNG images with [SGF Postcards](https://sgf2mv.soumyak4.in/SGF-Postcards.html) |
-| ⚪⚫ [Go Timer](https://gotimer.soumyak4.in) | An offline-friendly Go clock with major time-control systems |
-| ⚫⚪ [Katrain Theme](https://github.com/SoumyaK4/Katrain-Theme-SoumyaK4) | A BadukTV-inspired theme with JeffSounds |
+| ⚪⚫ [Baduk Clock](/project/Baduk-Clock/) | An offline Go timer with five time controls and saved presets |
+| ⚫⚪ [KaTrain Theme](https://github.com/SoumyaK4/Katrain-Theme-SoumyaK4) | A BadukTV-inspired theme with JeffSounds |
 | ⚪⚫ [Free Cloud KataGo](https://github.com/SoumyaK4/SWHub/tree/SWHub/Docs/Free%20Cloud%20Katago) | Colab and Modal guides for remote analysis and KataGo training contribution |
-| ⚫⚪ [OGS Script](https://github.com/SoumyaK4/OGS-Tampermonkey) | Custom backgrounds, compact layouts, move navigation, and review tools for Online-Go.com |
+| ⚫⚪ [OGS Userscript](/project/OGS-Userscript/) | Customize Online-Go.com, review games, and export selected SGFs as a ZIP |
 | ⚪⚫ [BLABE](https://discord.gg/ptjzTWU9SP) | Live annotation of Go boards from video footage. Shared privately with organisations; contact me for access enquiries |
 | 📚 [Sensei's Library Script](https://gist.github.com/SoumyaK4/527634f02694d3de9e73123f9c611726) | A dark theme and compact BesoGo SGF popup for Sensei's Library |
 | 🤖 [TsumeGod](https://tsumegod.soumyak4.in/) | A Telegram tsumego bot with thousands of puzzles and daily practice |
@@ -45,10 +45,10 @@ I teach Martial Arts and create practical learning resources & tools that make i
 ---
 
 | 👾 Streaming | [Twitch](https://twitch.tv/SoumyaK4) |
-| 👨🏻‍💻 Projects | [Projects List](/Projects) |
-| 🎓 Academics | [Formal Studies](/Academics) |
-| ✨ Achievements | [Experiences](/Experiences) |
-| 📮 Posts | [Blog](/Blog) |
+| 👨🏻‍💻 Projects | [Projects List](/Projects/) |
+| 🎓 Academics | [Formal Studies](/Academics/) |
+| ✨ Achievements | [Experiences](/Experiences/) |
+| 📮 Posts | [Blog](/Blog/) |
 | 💬 For Queries | <a href="https://discord.gg/ptjzTWU9SP"><img alt="Discord chat: members online" src="https://img.shields.io/discord/1369452545730285698?label=Contact&amp;logo=discord&amp;logoColor=white&amp;color=35664a"></a> | 
 
 ![](https://komarev.com/ghpvc/?username=soumyak4&label=Views&color=brightgreen) 

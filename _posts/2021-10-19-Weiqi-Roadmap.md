@@ -11,9 +11,9 @@ image:
  lqip: data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoUAAsAPzmGuVOvKSWisAgB4CcJYgCw7CIHjdheu9+YMN0wAAD9n5p/paiWQEU8KwbiX+UOv3DkEFq0xDtZdLE07pGB+i3j16uWxdugR7TSho78HT4AAA==
 ---
 
-Weiqi Roadmap started as my study notes and has grown into a guide for learning Go/Baduk/Weiqi. Follow the [rank-based roadmap](https://weiqi.soumyak4.in/roadmap/), browse the [resource directory](https://weiqi.soumyak4.in/posts/weiqi-resources/), or find [books for your level](https://weiqi.soumyak4.in/posts/books/).
+Weiqi Roadmap started as my study notes and has grown into a guide for learning Go/Baduk/Weiqi. The [beginner guide](https://weiqi.soumyak4.in/posts/ddk/) goes from the rules to 10 kyu. The [intermediate guide](https://weiqi.soumyak4.in/posts/sdk/) picks up at single-digit kyu and points toward shodan. See the [full roadmap](https://weiqi.soumyak4.in/roadmap/) to find the guide for your rank.
 
-The resource directory now has dedicated pages for places to play, databases, tools, puzzles, AI, video lectures, books, and paid or freemium resources.
+The [resource directory](https://weiqi.soumyak4.in/posts/weiqi-resources/) has dedicated pages for places to play, databases, tools, puzzles, AI, video lectures, books, and paid or freemium resources. The [book guide](https://weiqi.soumyak4.in/posts/books/) lists recommendations by level and study topic.
 
 <hr>
 <a href="https://buymeacoffee.com/soumyak4" target="_blank" rel="noopener noreferrer" class="btn coffee fas fa-mug-hot"> Buy Me a Coffee</a>

@@ -1,11 +1,10 @@
 ---
+title: Experiences
+description: A timeline of my Go tournaments, teaching, martial arts, and studies.
 icon: fas fa-brain
 order: 1
 permalink: /Experiences/
 ---
-
-## This page is more like a timeline of my life's events
-<hr>
 
 <details>
 <summary><h2 style="display: inline;">ToC</h2></summary>
@@ -29,7 +28,7 @@ permalink: /Experiences/
 
 ## 2026
 
-1. **April** - Team Leader for India in 4th Asia Weiqi Championship
+1. **April** - Served as India’s team leader at the [4th Asian Amateur Weiqi Championship](https://aigp.org.in/2026/04/30/results-from-aawc-and-aigp-league.html).
 
 ## 2025
 
@@ -37,7 +36,7 @@ permalink: /Experiences/
 2. **17 February** - Hosting the 2nd Indian Online <a href="https://leago.gg/event/mojchja" target="_blank">Quarterly Go Tournament</a>.
 3. **27 April** - Co-hosting <a href="https://aigp.org.in/2025/04/01/indo-malaysian-friendship-cup.html" target="_blank">Indo-Malaysian Friendship Go Cup</a>, the first Online International Go Tournament by India.
 4. **21-25 May** - Represented India in 3rd Asian Amateur Weiqi Championship
-5. **7–14 November** - Represented India at the <a href="https://kpmc.kbaduk.or.kr/us/2025/player" target="_blank">20th Korea Prime Minister Cup International Baduk Championship</a>.
+5. **7–14 November** - Represented India at the <a href="https://kpmc.kbaduk.or.kr/us/2025/player" target="_blank">20th Korea Prime Minister Cup International Baduk Championship</a> in Taebaek, South Korea.
 
 ## 2024
 

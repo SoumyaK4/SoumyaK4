@@ -1,6 +1,6 @@
 ---
 title: Introducing BadukTube
-description: A searchable collection of free video lectures and study series for Go/Baduk/Weiqi.
+description: Find free Go video lectures by rank, topic, tag, or board patterns.
 date: 2025-04-10 00:00:00 +0530
 image:
  path: /assets/img/baduktube.webp
@@ -14,6 +14,10 @@ permalink: /project/BadukTube/
 BadukTube makes free YouTube Go/Baduk/Weiqi lectures easier to find. Search by title and narrow the results by **rank, topic, and tags**, or browse curated collections for a focused study session.
 
 [Browse the live catalogue](https://baduktube.soumyak4.in/) or explore [collections](https://baduktube.soumyak4.in/collections) from Clossius, EGF Academy, Go Magic, Yunguseng Dojang, and others.
+
+## Find a lecture by board patterns
+
+Open [Pattern Search](https://baduktube.soumyak4.in/patterns) and place the stones for a shape, or play out a short move sequence on the search board. Narrow the matches by rank, topic, or tag, then open a result at the timestamp where the position appears. Use **Use board** to load a result back into the editor and search from that position.
 
 <hr>
 <a href="https://buymeacoffee.com/soumyak4" target="_blank" rel="noopener noreferrer" class="btn coffee fas fa-mug-hot"> Buy Me a Coffee</a>

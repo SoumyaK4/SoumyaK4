@@ -1,4 +1,6 @@
 ---
+title: Academics
+description: My degree, professional certificates, and digital badges.
 icon: fas fa-graduation-cap
 order: 2
 permalink: /Academics/

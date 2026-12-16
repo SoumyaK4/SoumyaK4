@@ -8,7 +8,7 @@ tag: [Go, Baduk, Weiqi, Vietnam, Go Ratings]
 permalink: /project/Vietnam-Go/
 ---
 
-Development has ended. The [VietGo prototype](https://viet-go.soumyak4.in/) was built to track player ratings and tournaments in Vietnam.
+I built VietGo as a prototype for tracking Go player ratings and tournaments in Vietnam. The project is archived.
 
 ## Changelog
 
