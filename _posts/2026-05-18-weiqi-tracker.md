@@ -1,7 +1,7 @@
 ---
 title: Weiqi Tracker
 description: An offline Go training log for games, tsumego, and practice objectives.
-date: 2026-12-16 00:00:00 +0530
+date: 2026-05-18 00:00:00 +0530
 type: project
 category: [Let's Go!!!!, Weiqi Tracker]
 tag: [Go, Baduk, Weiqi, training, Tsumego, PWA]

@@ -1,8 +1,9 @@
 ---
 title: LangFlash
 description: Offline character flashcards and spaced repetition for Hangul, Japanese kana, and simplified Chinese.
-date: 2026-11-11 00:00:00 +0530
+date: 2026-11-09 00:00:00 +0530
 type: project
+pin: true
 category: [LangFlash]
 tag: [Languages, Flashcards, Learning, PWA]
 permalink: /project/LangFlash/

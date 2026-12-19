@@ -1,7 +1,7 @@
 ---
 title: SGF to Music Video
 description: Turn Go game records into music videos and customizable PNG postcards in your browser.
-date: 2026-11-11 00:00:00 +0530
+date: 2026-05-28 00:00:00 +0530
 type: project
 category: [Let's Go!!!!, SGF to Music Video]
 tag: [Go, Baduk, Weiqi, SGF, Music, Video]

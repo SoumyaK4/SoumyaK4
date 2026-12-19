@@ -45,24 +45,23 @@
 
 [Academics](https://soumyak4.in/Academics/) · [Experiences](https://soumyak4.in/Experiences/) · [Buy Me a Coffee ☕](https://buymeacoffee.com/soumyak4)
 
-### Development Stats from 16 December 2026
+### Development Stats
 
 [Recent GitHub activity](https://github.com/SoumyaK4)
 
-![Code Time](https://img.shields.io/badge/Code%20Time-1%2C301%20hrs%2057%20mins-blue?style=flat)
+**Coding stats**
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-51.03%20million%20lines%20of%20code-blue?style=flat)
+![Code Time](https://img.shields.io/badge/Code%20Time-1%2C351%20hrs%2057%20mins-blue?style=flat)
 
-**🐱 My GitHub Data** 
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-56.03%20million%20lines%20of%20code-blue?style=flat)
 
-> 📦 1.7 MB Used in GitHub's Storage 
- > 
-> 🏆 3,560 Contributions in the Year 2026
- > 
-> 📜 25 Public Repositories 
- > 
-> 🔑 36 Private Repositories 
- > 
+**GitHub stats as of 20 December 2026**
+
+ 📦 3.1 GB combined repository size<br>
+ 🏆 3,607 contributions in 2026<br>
+ 📜 26 public repositories<br>
+ 🔑 37 private repositories<br>
+
 ![GitHub profile views](https://komarev.com/ghpvc/?username=soumyak4&label=Profile%20views&color=brightgreen) <br>
 
 </div>

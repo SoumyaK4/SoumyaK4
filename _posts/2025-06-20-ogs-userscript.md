@@ -1,7 +1,7 @@
 ---
 title: OGS Userscript
 description: Customize Online-Go.com, navigate game records, and export selected games in a single SGF ZIP.
-date: 2026-12-16 00:00:00 +0530
+date: 2025-06-20 00:00:00 +0530
 type: project
 category: [Let's Go!!!!, OGS Userscript]
 tag: [Go, Baduk, Weiqi, OGS, Tampermonkey, SGF]

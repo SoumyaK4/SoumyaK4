@@ -1,7 +1,7 @@
 ---
 title: Baduk Clock
 description: An installable Go timer with five time controls, saved presets, and game statistics.
-date: 2026-12-16 00:00:00 +0530
+date: 2025-12-05 00:00:00 +0530
 type: project
 category: [Let's Go!!!!, Baduk Clock]
 tag: [Go, Baduk, Weiqi, Timer, PWA]
