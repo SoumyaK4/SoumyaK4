@@ -8,6 +8,8 @@ pin: true
 permalink: /project/RhymeTime/
 ---
 
+Last updated: 28 December 2026
+
 ## [RhymeTime](https://rhymetime.soumyak4.in)
 
 Made this on a whim, because I wanted to play a game where I could rhyme words but couldn't find anything good on the web
