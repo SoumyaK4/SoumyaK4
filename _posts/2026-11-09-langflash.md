@@ -9,6 +9,8 @@ tag: [Languages, Flashcards, Learning, PWA]
 permalink: /project/LangFlash/
 ---
 
+Last updated: 07 December 2026
+
 LangFlash is a free flashcard app for memorizing Korean Hangul, Japanese Kana(Hiragana and Katakana), and simplified Chinese characters. Learn readings and starter words with spaced repetition, then use free practice to work on what you find difficult.
 
 [Start practising](https://lang.soumyak4.in/) · [Browse character guides](https://lang.soumyak4.in/guides/)
