@@ -8,9 +8,11 @@ tag: [Go, Baduk, Weiqi, training, Tsumego, PWA]
 permalink: /project/Weiqi-Tracker/
 ---
 
-Weiqi Tracker gives you one place to record serious games, log tsumego practice, and see what you’ve been working on. It’s an installable web app you can use offline, with your training data stored in your browser.
+Weiqi Tracker’s game review and practice tracking features are now part of [SWHub](/project/SWHub/). SWHub also offers KataGo game reviews, drills based on your mistakes, and progress tracking for its built-in puzzles.
 
-[Open Weiqi Tracker](https://wq-tracker.soumyak4.in/)
+[Explore SWHub](/project/SWHub/) · [Open the standalone Weiqi Tracker](https://wq-tracker.soumyak4.in/)
+
+The standalone tracker is an installable web app that works offline and stores your training data in your browser.
 
 ## Record and review your practice
 
