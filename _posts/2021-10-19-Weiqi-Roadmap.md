@@ -22,6 +22,10 @@ The [resource directory](https://weiqi.soumyak4.in/posts/weiqi-resources/) has d
 
 ## Changelog for [Weiqi Roadmap](https://weiqi.soumyak4.in)
 
+### New Year Update - 29 December 2026
+
+1. A lot of content update for New Year
+
 ### Link maintenance - 4 November 2026
 
 1. Removed unavailable resources, including broken ExploreBaduk links.
