@@ -26,6 +26,10 @@ Open [Pattern Search](https://baduktube.soumyak4.in/patterns) and place the ston
 
 ## Changelog for [BadukTube](https://baduktube.soumyak4.in)
 
+### Content Update - 28 December 2026
+
+1. A lot of new lectures along with their pattern search index, also available within [SWHub](/project/SWHub/)
+
 ### Pattern Search - 18 November 2026
 
 1. Now you can search for a lecture by playing a sequence/shape on the board.
