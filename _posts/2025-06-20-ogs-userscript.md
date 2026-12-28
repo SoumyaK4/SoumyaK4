@@ -13,7 +13,7 @@ My Tampermonkey script adds a compact desktop layout and review shortcuts to [On
 ## Review a game
 
 - Scroll over a supported board to step through the moves. Alt-click a stone to jump to the move that placed it.
-- Open the move-timing chart from the dock to see how long each player spent on their moves.
+- Open the move-timing chart from the dock to see how long each player spent on their moves. On a review of an OGS game, the chart can use the times recorded in the original game.
 - Use the background picker to choose a local image or an image URL, or return to the OGS default.
 
 ## Download a set of games
