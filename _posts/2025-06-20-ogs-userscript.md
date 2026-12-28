@@ -8,6 +8,8 @@ tag: [Go, Baduk, Weiqi, OGS, Tampermonkey, SGF]
 permalink: /project/OGS-Userscript/
 ---
 
+Last updated: 28 December 2026
+
 My Tampermonkey script adds a compact desktop layout and review shortcuts to [Online-Go.com](https://online-go.com/). You can also change the site background or download a set of games from a player’s profile.
 
 ## Review a game
